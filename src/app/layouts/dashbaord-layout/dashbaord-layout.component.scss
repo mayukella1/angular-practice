@@ -1,0 +1,28 @@
+.container {
+  height: 100vh;
+}
+
+mat-sidenav {
+  width: 250px;
+  background: #fafafa;
+}
+
+mat-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.title {
+  margin-left: 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.content {
+  padding: 20px;
+}

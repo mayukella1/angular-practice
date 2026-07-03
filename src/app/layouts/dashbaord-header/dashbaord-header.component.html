@@ -1,0 +1,21 @@
+<mat-toolbar color="white" class="custom-toolbar">
+    <!-- Menu Icon -->
+    <button mat-icon-button aria-label="Toggle menu" >
+        <mat-icon>menu</mat-icon>
+    </button>
+
+    <!-- Logo and App Name -->
+    <div class="logo-container"  style="cursor: pointer;">
+        <img src="anshri_auth_logo.png" >
+
+    </div>
+
+    <span class="spacer"></span>
+
+
+    <!-- User Menu -->
+    <mat-menu #menu="matMenu">
+        <button mat-menu-item >Profile</button>
+        <button mat-menu-item >Logout</button>
+    </mat-menu>
+</mat-toolbar>
